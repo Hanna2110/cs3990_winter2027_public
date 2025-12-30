@@ -50,6 +50,6 @@ Before to start your 1st Assignment please complete the following steps:
 
 !!! Insert the link to your web site hosted on GitHub into your submission
 
-    Good luck to everyone!!!
+ Good luck to everyone!!!
 
 
