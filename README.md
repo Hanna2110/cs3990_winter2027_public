@@ -23,15 +23,15 @@ https://gohugo.io/hosting-and-deployment/hosting-on-github/
 4. Create index.html and all files you will need for the 1st Assignment (Complete your Assignment: try to make a new Commit after completing each task/page)
 
 Please follow the required web site structure (your folder(s) structure):
->Favicons
+* Favicons
 --someicon.png
 --....
->Images
+* Images
 --someimage.jpeg
 --...
->Styles
+* Styles
 --styles.css
->Fonts
+* Fonts
 --...
 index.html - your Home page
 page2.html
