@@ -1,5 +1,6 @@
-# cs3990
-CS 3990: Web Based Internet Technology 3 (3-0-3) UT
+# cs3990 - winter 2026
+
+## CS 3990: Web Based Internet Technology 3 (3-0-3) UT
 
 For the 1st part of our Practice we will use GitHub Pages
 
