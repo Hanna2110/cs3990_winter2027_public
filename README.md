@@ -24,15 +24,15 @@ https://gohugo.io/hosting-and-deployment/hosting-on-github/
 
 Please follow the required web site structure (your folder(s) structure):
 * Favicons
---someicon.png
---....
+  * someicon.png
+  * ....
 * Images
---someimage.jpeg
---...
+  * someimage.jpeg
+  * ...
 * Styles
---styles.css
+  * styles.css
 * Fonts
---...
+  * ...
 index.html - your Home page
 page2.html
 page3.html
