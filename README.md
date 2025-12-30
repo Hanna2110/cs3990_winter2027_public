@@ -44,11 +44,12 @@ Before to start your 1st Assignment please complete the following steps:
 12. Complete your Assignment (try to make a new Commit after completing each task/page)
 13. Push the Local Changes to the Remote Host & Sync Changes
 14. To see your published site, under "GitHub Pages", click  Visit site.
-15. ![image](https://github.com/user-attachments/assets/feb2d291-13e8-4d15-9f72-3023e749e821)
-16. Check you web site. See an example below:
-17. ![image](https://github.com/user-attachments/assets/421c2030-9b0b-4ed1-b0ca-9614abc0e20d)
+15. <img width="860" height="183" alt="image" src="https://github.com/user-attachments/assets/5f807714-2269-4c11-ad21-c62439d4242f" />
 
-18. Insert the link to your web site hosted on GitHub into your submission
+17. Check you web site. See an example below:
+18. ![image](https://github.com/user-attachments/assets/421c2030-9b0b-4ed1-b0ca-9614abc0e20d)
+
+19. Insert the link to your web site hosted on GitHub into your submission
 
     Good luck to everyone!!!
 
